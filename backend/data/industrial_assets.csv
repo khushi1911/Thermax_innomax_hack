@@ -1,0 +1,11 @@
+asset_name,asset_type,latitude,longitude,elevation_m,heat_exposure,coastal_vulnerability,flood_risk,climate_risk_score,risk_level
+Factory A,Manufacturing Plant,13.0827,80.2707,12,35,0.75,0.7,0.6099999999999999,High
+Factory B,Textile Plant,13.115,80.29,8,42,0.65,0.8,0.641,High
+Factory C,Food Processing,13.05,80.18,18,20,0.35,0.55,0.385,Medium
+Factory D,Chemical Plant,13.15,80.3,6,55,0.85,0.85,0.76,High
+Factory E,Power Facility,13.02,80.25,10,48,0.7,0.75,0.654,High
+Factory F,Manufacturing Plant,13.2,80.15,25,15,0.25,0.375,0.27,Low
+Substation A,Substation,13.09,80.26,7,50,0.8,0.825,0.72,High
+Substation B,Substation,13.18,80.22,20,25,0.4,0.5,0.395,Medium
+Boiler Unit A,Boiler,13.082,80.271,11,38,0.72,0.725,0.62,High
+Boiler Unit B,Boiler,13.115,80.291,9,45,0.68,0.775,0.649,High
